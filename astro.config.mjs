@@ -5,9 +5,12 @@ export default defineConfig({
     site: "https://amblelabs.dev",
     integrations: [astroFont()],
     build: {
-        inlineStylesheets: "always",
+      inlineStylesheets: "always",
     },
     experimental: {
-        svgo: true,
-    },
+      svgo: true,
+  },
+  redirects: {
+    '/wiki': 'https://wiki.amblelabs.dev'
+  }
 });
