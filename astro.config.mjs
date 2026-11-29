@@ -11,6 +11,7 @@ export default defineConfig({
       svgo: true,
   },
   redirects: {
-    '/wiki': 'https://wiki.amblelabs.dev'
+    '/wiki': 'https://wiki.amblelabs.dev',
+    '/wiki/)': '/wiki'
   }
 });
