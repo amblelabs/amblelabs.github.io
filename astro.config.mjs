@@ -12,6 +12,6 @@ export default defineConfig({
   },
   redirects: {
     '/wiki': 'https://wiki.amblelabs.dev',
-    '/wiki/)': '/wiki'
+    '/discord': 'https://discord.gg/amblelabs',
   }
 });
